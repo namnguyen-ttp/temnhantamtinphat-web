@@ -237,4 +237,20 @@ POSTS = [
           ("Mua lẻ vài cuộn decal Avery được không?", "Được. Xưởng xả cuộn lớn và bế theo khổ tem anh/chị cần, nhận đơn từ 5–10 cuộn tùy quy cách."),
           ("Không biết mã thì chọn thế nào?", "Anh/chị cho biết dán lên bề mặt gì, bảo quản khô hay lạnh, in bằng máy gì. Nhân viên chọn mã phù hợp và báo giá theo khổ.")],
   "cta": "Cần decal Avery, UPM đúng mã, đúng khổ?"},
+ {"slug": "xuong-in-tem-nhan-tam-tin-phat-binh-chanh", "cat": "tem-nhan-mau", "short": "Bên trong xưởng Tâm Tín Phát",
+  "title": "Bên trong xưởng in tem nhãn Tâm Tín Phát: kho giấy in nhiệt, decal có sẵn mỗi ngày",
+  "seo_title": "Xưởng in tem nhãn Tâm Tín Phát Bình Chánh: kho giấy in nhiệt, decal có sẵn | Tâm Tín Phát",
+  "desc": "Video tham quan xưởng in tem nhãn Tâm Tín Phát tại Bình Chánh: kho giấy in nhiệt, decal có sẵn, máy đóng gói tự động, in decal màu số lượng nào cũng làm.",
+  "date": "2026-12-05", "date_vn": "05/12/2026", "mins": 3,
+  "video": {"cap": "Tham quan xưởng in tem nhãn Tâm Tín Phát", "yt": ""},
+  "intro": "Nhiều khách hàng hỏi: đặt tem nhãn, giấy in nhiệt ở Tâm Tín Phát thì hàng làm ở đâu, có sẵn không, giao có nhanh không? Cách trả lời rõ nhất là mời anh/chị đi một vòng xưởng qua video và hình ảnh dưới đây.",
+  "sections": [
+   {"id": "xuong", "h": "Xưởng sản xuất trực tiếp tại Bình Chánh", "html": "<p>Xưởng Tâm Tín Phát đặt tại E9/8 Nguyễn Hữu Trí, Tân Nhựt, Bình Chánh, TP.HCM. Vì sản xuất trực tiếp, không qua trung gian, khách hàng nhận được giá tận xưởng và làm việc thẳng với người in.</p><p><a href=\"https://drive.google.com/file/d/1VoJFvarS5urzf3l-V1LSaJnFAdLtJXn9/view\" target=\"_blank\" rel=\"noopener\">Xem video tham quan xưởng (34 giây)</a></p>"},
+   {"id": "kho", "h": "Kho giấy in nhiệt, decal, tem nhãn có sẵn", "html": "<p>Nhà xưởng rộng, kho lớn với hàng nghìn cuộn giấy in nhiệt, decal và tem nhãn có sẵn mỗi ngày. Nhờ vậy đơn hàng phổ thông như tem mã vạch, tem vận đơn, giấy in bill có thể xuất kho nhanh và giao đi toàn quốc.</p><h3>Những dòng hàng chính</h3><ul><li>Giấy in nhiệt, decal nhiệt cho tem cân, tem vận đơn, tem mã vạch.</li><li>Tem bế trắng theo khổ máy in.</li><li>Tem nhãn màu in theo yêu cầu: in 5–6 màu, dạng tờ và cuộn, cán màng, bế hình.</li><li>Decal vỡ làm tem bảo hành.</li></ul>"},
+   {"id": "dong-goi", "h": "Máy đóng gói tự động: cuộn đủ mét, đóng gói chuẩn", "html": "<p>Thành phẩm được qua máy đóng gói tự động trước khi giao. Mỗi cuộn được đóng gói kín, gọn, hạn chế bụi ẩm và trầy xước trong quá trình vận chuyển, giúp cuộn tem đến tay khách vẫn chạy máy in ổn định.</p>"},
+   {"id": "decal-mau", "h": "Decal màu số lượng nào cũng làm", "html": "<p>Shop mới, thương hiệu nhỏ cần vài cuộn tem để bán thử hay doanh nghiệp cần số lượng lớn đều được nhận. Anh/chị chỉ cần gửi kích thước, chất liệu mong muốn và file thiết kế (hoặc logo, nội dung), xưởng gửi layout duyệt trước khi in. Hệ thống quản lý chất lượng của xưởng đạt ISO 9001:2015.</p>"}
+  ],
+  "faq": [("Có ghé xưởng xem hàng được không?", "Được, anh/chị nhắn Zalo 0961 232 277 trước để xưởng sắp xếp người đón."),
+          ("Giao hàng đi tỉnh được không?", "Có, xưởng giao nhanh toàn quốc.")],
+  "cta": "Cần tem nhãn, giấy in nhiệt giá tận xưởng?"},
 ]

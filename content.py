@@ -253,4 +253,22 @@ POSTS = [
   "faq": [("Có ghé xưởng xem hàng được không?", "Được, anh/chị nhắn Zalo 0961 232 277 trước để xưởng sắp xếp người đón."),
           ("Giao hàng đi tỉnh được không?", "Có, xưởng giao nhanh toàn quốc.")],
   "cta": "Cần tem nhãn, giấy in nhiệt giá tận xưởng?"},
+ {"slug": "quy-trinh-in-tem-nhan-mau-theo-yeu-cau", "cat": "tem-nhan-mau", "short": "Quy trình in tem nhãn màu",
+  "title": "Quy trình in tem nhãn màu theo yêu cầu: in 5–6 màu, cán màng, bế hình tại xưởng",
+  "seo_title": "In tem nhãn màu theo yêu cầu: in 5–6 màu, cán màng, bế hình | Tâm Tín Phát",
+  "desc": "Quy trình in tem nhãn màu theo yêu cầu tại xưởng Tâm Tín Phát: in 5–6 màu, cán màng bóng/mờ, bế hình, giao dạng tờ hoặc cuộn. Báo giá nhanh qua Zalo.",
+  "date": "2026-12-07", "date_vn": "07/12/2026", "mins": 3,
+  "video": {"cap": "Quy trình in tem nhãn màu tại Tâm Tín Phát", "yt": ""},
+  "intro": "Anh/chị cần tem nhãn màu cho sản phẩm nhưng chưa rõ xưởng làm thế nào, cần chuẩn bị gì? Bài viết này tóm tắt quy trình in tem nhãn màu theo yêu cầu tại xưởng Tâm Tín Phát, từ file thiết kế đến thành phẩm giao tận tay.",
+  "sections": [
+   {"id": "vi-sao", "h": "Vì sao tem nhãn màu quyết định ấn tượng đầu tiên", "html": "<p>Trên kệ hàng, khách thường nhìn thấy tem nhãn trước khi cầm sản phẩm lên. Một con tem màu sắc rõ, chữ sắc nét, cắt gọn theo hình chai lọ hay hộp giúp sản phẩm trông chuyên nghiệp hơn và dễ nhận ra thương hiệu. Vì vậy, tem nhãn màu in theo yêu cầu không chỉ để ghi thông tin mà còn là một phần của bao bì bán hàng.</p><p><a href=\"https://drive.google.com/file/d/1L5FnNPB69asZK_pjJ-zZHVsOt96aydqr/view\" target=\"_blank\" rel=\"noopener\">Xem video quy trình in tem nhãn màu (18 giây)</a></p>"},
+   {"id": "in-mau", "h": "Bước 1: In 5–6 màu theo file thiết kế", "html": "<p>Xưởng Tâm Tín Phát in tem nhãn màu với 5–6 màu, đủ để thể hiện logo, hình sản phẩm và màu nhận diện thương hiệu. Trước khi in, xưởng kiểm tra file thiết kế: kích thước tem, khoảng cách lề, độ phân giải hình ảnh và màu chủ đạo, để bản in ra đúng với mẫu anh/chị đã duyệt.</p><h3>Nên chuẩn bị gì trước khi gửi file</h3><ul><li>File thiết kế (AI, PDF hoặc ảnh rõ nét) hoặc ý tưởng, logo để xưởng hỗ trợ dàn trang.</li><li>Kích thước tem và hình dạng mong muốn (chữ nhật, tròn, bo góc, theo hình sản phẩm).</li><li>Bề mặt dán: chai nhựa, thủy tinh, hộp giấy, túi zip…</li><li>Số lượng cần in và dạng giao: tờ hay cuộn.</li></ul>"},
+   {"id": "can-mang", "h": "Bước 2: Cán màng bóng hoặc mờ", "html": "<p>Sau khi in, tem có thể được cán màng để bảo vệ bề mặt mực in. Màng bóng cho màu tươi, nổi bật; màng mờ cho cảm giác sang, nhẹ nhàng. Lớp màng giúp tem bền hơn khi sản phẩm được cầm nắm, vận chuyển hoặc tiếp xúc với độ ẩm.</p>"},
+   {"id": "be-hinh", "h": "Bước 3: Bế hình theo mẫu", "html": "<p>Bế (cắt khuôn) giúp tem có đúng hình dạng mong muốn: tròn, oval, bo góc hay viền theo hình logo. Tem bế gọn giúp việc dán nhanh, thẳng hàng và đẹp hơn, đặc biệt khi dán số lượng lớn hoặc dùng máy dán tem.</p>"},
+   {"id": "thanh-pham", "h": "Thành phẩm dạng tờ hoặc cuộn", "html": "<p>Tùy cách dán, xưởng giao tem dạng tờ (tiện dán tay, số lượng vừa) hoặc dạng cuộn (hợp dán máy, dán số lượng lớn). Ngoài tem sản phẩm, xưởng còn làm decal vỡ chống bóc cho tem bảo hành và decal màu với số lượng nào cũng làm, phù hợp cả shop mới bắt đầu lẫn doanh nghiệp sản xuất.</p><h3>Ứng dụng phổ biến</h3><ul><li>Tem logo, tem dán hộp quà, túi giấy.</li><li>Tem nhãn mỹ phẩm, thực phẩm, đồ uống, nông sản.</li><li>Tem bảo hành bằng decal vỡ.</li></ul>"},
+   {"id": "vi-sao-chon", "h": "Vì sao chọn xưởng Tâm Tín Phát", "html": "<ul><li>Xưởng sản xuất trực tiếp tại E9/8 Nguyễn Hữu Trí, Tân Nhựt, Bình Chánh, TP.HCM.</li><li>Đội ngũ khoảng 100 nhân sự, quy trình theo chuẩn ISO 9001:2015.</li><li>Làm trọn từ in màu, cán màng đến bế hình ngay tại xưởng.</li><li>Báo giá nhanh qua Zalo 0961 232 277, giao hàng toàn quốc.</li></ul>"}
+  ],
+  "faq": [("In tem nhãn màu số lượng ít được không?", "Được, decal màu số lượng nào xưởng cũng làm. Anh/chị nhắn Zalo 0961 232 277 để được báo giá."),
+          ("Chưa có file thiết kế thì sao?", "Anh/chị gửi logo, ý tưởng và kích thước tem qua Zalo, xưởng hỗ trợ tư vấn dàn trang trước khi in.")],
+  "cta": "Cần in tem nhãn màu theo yêu cầu?"},
 ]

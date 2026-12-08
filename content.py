@@ -271,4 +271,21 @@ POSTS = [
   "faq": [("In tem nhãn màu số lượng ít được không?", "Được, decal màu số lượng nào xưởng cũng làm. Anh/chị nhắn Zalo 0961 232 277 để được báo giá."),
           ("Chưa có file thiết kế thì sao?", "Anh/chị gửi logo, ý tưởng và kích thước tem qua Zalo, xưởng hỗ trợ tư vấn dàn trang trước khi in.")],
   "cta": "Cần in tem nhãn màu theo yêu cầu?"},
+ {"slug": "tem-be-trang-chon-chat-lieu-kich-thuoc", "cat": "tem-nhan-trang", "short": "Tem bế trắng: chọn chất liệu, kích thước",
+  "title": "Tem bế trắng là gì? Cách chọn chất liệu, kích thước tem dạng tờ và dạng cuộn",
+  "seo_title": "Tem bế trắng dạng tờ, dạng cuộn: chọn chất liệu, kích thước | Tâm Tín Phát",
+  "desc": "Tem bế trắng là decal nền trắng bế sẵn từng con. Cách chọn decal giấy, decal nhiệt, decal nhựa và khổ 50×30, 35×22, 100×150. Báo giá qua Zalo 0961 232 277.",
+  "date": "2026-12-08", "date_vn": "08/12/2026", "mins": 3,
+  "video": {"cap": "Tem bế trắng tại xưởng Tâm Tín Phát", "yt": ""},
+  "intro": "Tem bế trắng là loại tem dùng nhiều nhất trong kho vận, shop online và cửa hàng: dán thùng, dán sản phẩm, in mã vạch hoặc ghi tay. Bài viết này giúp anh/chị chọn đúng chất liệu, kích thước và quy cách tem bế trắng trước khi đặt in tại xưởng Tâm Tín Phát.",
+  "sections": [
+   {"id": "tem-be-trang-la-gi", "h": "Tem bế trắng là gì?", "html": "<p>Tem bế trắng là decal nền trắng đã được máy bế cắt sẵn thành từng con tem theo khuôn, nằm trên lớp đế giấy. Khi dùng, chỉ cần bóc từng con và dán, hoặc lắp cả cuộn vào máy in mã vạch để in nội dung. Vì không in màu sẵn, tem bế trắng linh hoạt cho nhiều mục đích: tem giá, tem mã vạch, tem vận chuyển, tem ghi chú lô hàng.</p><p><a href=\"https://www.facebook.com/reel/2335442207278766/\" target=\"_blank\" rel=\"noopener\">Xem video tem bế trắng tại xưởng (16 giây)</a></p>"},
+   {"id": "chat-lieu", "h": "Chọn chất liệu phù hợp", "html": "<h3>Decal giấy</h3><p>Phù hợp tem dán thùng carton, tem giá, tem ghi tay; dùng với máy in mã vạch qua ruy băng mực.</p><h3>Decal nhiệt</h3><p>In nhiệt trực tiếp, không cần ruy băng mực; hay dùng cho tem vận đơn, tem mã vạch ở kho và shop online.</p><h3>Decal nhựa trắng</h3><p>Bền hơn khi dán lên chai lọ, bề mặt dễ ẩm hoặc cần tem dùng lâu.</p>"},
+   {"id": "kich-thuoc", "h": "Kích thước và quy cách hay đặt", "html": "<ul><li>Tem mã vạch nhỏ: 35×22, 40×30, 50×30 mm.</li><li>Tem vận đơn, tem logistic: 100×150 mm.</li><li>Kích thước và hình dạng riêng: tròn, vuông, chữ nhật bo góc hoặc khuôn theo mẫu.</li></ul><p>Tem giao dạng cuộn (1 hoặc nhiều tem/hàng, cuộn đúng chiều máy in) hoặc dạng tờ để dán tay. Khi đặt tem cuộn cho máy in mã vạch, anh/chị nên gửi kèm tên máy in để xưởng chọn lõi cuộn và chiều cuộn phù hợp.</p>"},
+   {"id": "luu-y", "h": "Cần gửi gì để báo giá nhanh", "html": "<ul><li>Kích thước tem và hình dạng.</li><li>Chất liệu: decal giấy, decal nhiệt hay decal nhựa.</li><li>Dạng tờ hay dạng cuộn, số tem/hàng.</li><li>Số lượng cần đặt và có cần cán màng không.</li></ul>"},
+   {"id": "vi-sao-chon", "h": "Vì sao chọn xưởng Tâm Tín Phát", "html": "<ul><li>Xưởng sản xuất trực tiếp tại E9/8 Nguyễn Hữu Trí, Tân Nhựt, Bình Chánh, TP.HCM.</li><li>Đội ngũ khoảng 100 nhân sự, quy trình theo chuẩn ISO 9001:2015.</li><li>Bế theo kích thước yêu cầu, đường bế sắc nét, bóc dán dễ.</li><li>Báo giá nhanh qua Zalo 0961 232 277, giao hàng toàn quốc.</li></ul>"}
+  ],
+  "faq": [("Tem bế trắng có dùng được cho máy in mã vạch không?", "Được. Anh/chị gửi tên máy in và khổ tem, xưởng cuộn tem đúng chiều, đúng lõi để lắp vừa máy."),
+          ("Có bế được kích thước riêng không?", "Có, xưởng bế theo kích thước và hình dạng anh/chị yêu cầu. Nhắn Zalo 0961 232 277 để được tư vấn.")],
+  "cta": "Cần đặt tem bế trắng đúng khổ, đúng máy?"},
 ]

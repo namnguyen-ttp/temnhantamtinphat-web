@@ -288,4 +288,23 @@ POSTS = [
   "faq": [("Tem bế trắng có dùng được cho máy in mã vạch không?", "Được. Anh/chị gửi tên máy in và khổ tem, xưởng cuộn tem đúng chiều, đúng lõi để lắp vừa máy."),
           ("Có bế được kích thước riêng không?", "Có, xưởng bế theo kích thước và hình dạng anh/chị yêu cầu. Nhắn Zalo 0961 232 277 để được tư vấn.")],
   "cta": "Cần đặt tem bế trắng đúng khổ, đúng máy?"},
+
+ {"slug": "in-tem-nhan-tet-hop-qua-hu-mut-banh-keo", "cat": "tem-nhan-mau", "short": "In tem nhãn Tết cho hộp quà, hũ mứt",
+  "title": "In tem nhãn Tết cho hộp quà, hũ mứt, bánh kẹo: chuẩn bị gì để kịp hàng Tết?",
+  "seo_title": "In tem nhãn Tết cho hộp quà, hũ mứt, bánh kẹo – in 5–6 màu, bế hình | Tâm Tín Phát",
+  "desc": "In tem nhãn Tết cho hộp quà, hũ mứt, bánh kẹo, trà, hạt: in 5–6 màu, cán màng, bế hình, dạng tờ hoặc cuộn, số lượng nào cũng làm. Zalo 0961 232 277.",
+  "date": "2026-12-10", "date_vn": "10/12/2026", "mins": 3,
+  "video": {"cap": "Tem nhãn màu cho mùa Tết – Tâm Tín Phát Label", "yt": ""},
+  "intro": "Mùa Tết là lúc hũ mứt, hộp quà, bánh kẹo, trà, hạt dinh dưỡng bán chạy nhất trong năm. Cùng một sản phẩm, chỉ cần thêm chiếc tem nhãn màu in đẹp, đúng kích thước là món quà trông chỉn chu và dễ bán hơn hẳn. Bài viết này giúp anh/chị chuẩn bị đúng thông tin để in tem nhãn Tết nhanh, đẹp và kịp giao hàng tại xưởng Tâm Tín Phát.",
+  "sections": [
+   {"id": "vi-sao-can-tem-nhan-tet", "h": "Vì sao sản phẩm Tết nên có tem nhãn riêng?", "html": "<p>Khách mua quà Tết thường chọn bằng mắt trước: bao bì gọn gàng, tem nhãn rõ tên sản phẩm, thành phần, hạn dùng và thông tin liên hệ giúp món quà đáng tin hơn. Với cơ sở nhỏ, tem nhãn màu là cách nâng cấp bao bì nhanh mà không cần đổi hộp, đổi hũ.</p><p><a href=\"https://www.facebook.com/reel/1037984635257756/\" target=\"_blank\" rel=\"noopener\">Xem video tem nhãn màu cho mùa Tết (16 giây)</a></p>"},
+   {"id": "loai-tem-tet-pho-bien", "h": "Các loại tem nhãn Tết hay đặt", "html": "<h3>Tem dán hũ mứt, hũ hạt</h3><p>Thường là tem chữ nhật bo góc hoặc oval quấn quanh thân hũ, kèm tem tròn nhỏ dán nắp.</p><h3>Tem dán hộp quà, giỏ quà</h3><p>Tem tròn hoặc tem bế hình theo logo, dán niêm phong nắp hộp hoặc trang trí mặt hộp.</p><h3>Tem bánh kẹo, trà, đặc sản</h3><p>Tem thông tin sản phẩm đầy đủ tên, thành phần, khối lượng, ngày sản xuất, hạn dùng và thông tin cơ sở.</p><h3>Tem niêm phong bằng decal vỡ</h3><p>Decal vỡ bóc ra là rách, phù hợp làm tem niêm phong, tem bảo hành cho hộp quà cao cấp.</p>"},
+   {"id": "xuong-lam-duoc-gi", "h": "Xưởng Tâm Tín Phát làm được gì cho tem nhãn Tết?", "html": "<ul><li>In 5–6 màu, màu sắc tươi, sắc nét.</li><li>Cán màng bảo vệ bề mặt, hạn chế trầy và bám bẩn khi vận chuyển.</li><li>Bế hình theo yêu cầu: tròn, oval, vuông, hình đặc biệt theo logo.</li><li>Giao dạng tờ để dán tay hoặc dạng cuộn để dán bằng máy.</li><li>Decal màu số lượng nào cũng làm, phù hợp cả cơ sở nhỏ mới bán Tết lần đầu.</li><li>Xưởng E9/8 Nguyễn Hữu Trí, Tân Nhựt, Bình Chánh, đạt ISO 9001:2015.</li></ul>"},
+   {"id": "chuan-bi-truoc-khi-dat", "h": "Cần chuẩn bị gì trước khi đặt in?", "html": "<p>Để được báo giá nhanh và in đúng ngay lần đầu, anh/chị gửi qua Zalo các thông tin sau:</p><ol><li>Kích thước tem (dài × rộng) và hình dạng bế.</li><li>Số lượng cần in cho từng mẫu.</li><li>Chất liệu mong muốn: decal giấy, decal nhựa, decal vỡ…</li><li>Có cần cán màng không.</li><li>Dạng tờ hay dạng cuộn.</li><li>File thiết kế hoặc logo, nội dung chữ cần in.</li></ol><p>Chưa có file thiết kế cũng không sao: gửi logo, ý tưởng và kích thước, xưởng hỗ trợ tư vấn dàn trang trước khi in.</p>"},
+   {"id": "dat-som-kip-tet", "h": "Đặt sớm để kịp hàng Tết", "html": "<p>Càng gần Tết, đơn in tem càng nhiều. Anh/chị nên chốt mẫu và số lượng sớm để có thời gian duyệt màu, in, bế và giao hàng kịp trước đợt bán cao điểm. Nhắn Zalo 0961 232 277 để được tư vấn và báo giá nhanh.</p>"}
+  ],
+  "faq": [("In tem nhãn Tết số lượng ít có được không?", "Được, decal màu số lượng nào xưởng cũng làm. Anh/chị nhắn Zalo 0961 232 277 để được báo giá."),
+          ("Tem dán hũ mứt nên chọn dạng tờ hay dạng cuộn?", "Dán tay số lượng vừa phải thì chọn dạng tờ; dán bằng máy hoặc số lượng lớn thì chọn dạng cuộn."),
+          ("Có làm tem niêm phong hộp quà không?", "Có, xưởng nhận in decal vỡ làm tem niêm phong, tem bảo hành, bóc ra là rách.")],
+  "cta": "Cần in tem nhãn Tết cho hộp quà, hũ mứt, bánh kẹo?"},
 ]
